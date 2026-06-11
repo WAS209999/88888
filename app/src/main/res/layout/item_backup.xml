@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#FFFFFF"
+    android:padding="15dp"
+    android:layout_marginBottom="5dp"
+    android:elevation="2dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tv_backup_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="备份名称"
+            android:textSize="16sp"
+            android:textColor="#333"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tv_backup_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="时间"
+            android:textSize="12sp"
+            android:textColor="#999"/>
+
+        <TextView
+            android:id="@+id/tv_backup_device"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="设备"
+            android:textSize="12sp"
+            android:textColor="#999"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_restore"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="还原"
+        android:textColor="#FFFFFF"
+        android:background="#667eea"
+        android:padding="10dp 20dp"
+        android:textSize="13sp"
+        android:layout_marginRight="5dp"/>
+
+    <Button
+        android:id="@+id/btn_delete"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:text="删除"
+        android:textColor="#FFFFFF"
+        android:background="#dc3545"
+        android:padding="10dp 20dp"
+        android:textSize="13sp"/>
+
+</LinearLayout>
